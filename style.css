@@ -1,0 +1,113 @@
+body {
+  text-align: center;
+  margin: 0;
+  font-family: "Rethink Sans", sans-serif;
+  color: #40514e;
+}
+.top-container {
+  background-color: #e4f9f5;
+  position: relative;
+  padding-top: 100px;
+}
+h1 {
+  font-family: "Lobster Two", sans-serif;
+  font-size: 80px;
+  color: #66bfbf;
+  margin: 50px auto 0 auto;
+}
+h2 {
+  font-family: "Rethink Sans", sans-serif;
+  font-size: 40px;
+  color: #66bfbf;
+  padding-bottom: 10px;
+  font-weight: normal;
+}
+h3 {
+  font-size: 30px;
+  color: #66bfbf;
+  padding-bottom: 10px;
+  font-weight: normal;
+}
+li {
+  list-style: none;
+  font-size: 14pt;
+  line-height: 2;
+}
+p {
+  line-height: 2;
+  font-size: 14pt;
+}
+hr {
+  width: 4%;
+  border: dotted #eaf6f6 6px;
+  margin: 100px auto;
+  border-bottom: none;
+}
+.pro {
+  text-decoration: underline;
+}
+.hero {
+  text-align: center;
+}
+.top-cloud {
+  position: absolute;
+  top: 45px;
+  right: 300px;
+}
+.bottom-cloud {
+  position: absolute;
+  bottom: 300px;
+  left: 250px;
+}
+.middle-container {
+  margin: 100px 0;
+}
+.profile {
+  border-radius: 50%;
+  height: 150px;
+  width: 150px;
+  margin-bottom: 0;
+}
+.intro {
+  margin: auto;
+  width: 30%;
+}
+.parent {
+  display: grid;
+  grid-template-columns: 0.5fr 1fr;
+  grid-template-rows: repeat(2, 1fr);
+  margin: 100px auto 0 auto;
+  width: 50%;
+  row-gap: 2rem;
+  text-align: left;
+}
+.book,
+.Computer,
+.blank {
+  height: 150px;
+  width: 150px;
+  border-radius: 50%;
+}
+.btn {
+  background-color: #11999e;
+  font-family: "Rethink Sans", sans-serif;
+  margin: 10px 20px;
+  color: #eaf6f6;
+  border-radius: 8%;
+  padding: 10px;
+}
+.bottom-container {
+  background-color: #66bfbf;
+  padding: 50px 0 20px;
+}
+a {
+  color: #11999e;
+  margin: 10px 20px;
+  text-decoration: none;
+  font-family: "Rethink Sans", sans-serif;
+}
+.end {
+  color: #eaf6f6;
+  padding: 20px 0;
+  font-size: 0.75rem;
+}
